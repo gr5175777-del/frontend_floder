@@ -1,0 +1,36 @@
+.hero {
+    background: linear-gradient(
+            rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.4)
+        ),
+        url('https://images.unsplash.com/photo-1651080522038-4581e2195c00?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    color: rgb(240, 236, 236);
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.service-card {
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.achievement {
+    background: #f0fbff;
+}
+
+footer {
+    background: #111;
+    color: white;
+}
+
+.social i {
+    font-size: 20px;
+    margin: 0 8px;
+    color: white;
+}
